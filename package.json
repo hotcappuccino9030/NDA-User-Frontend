@@ -1,0 +1,21 @@
+{
+  "name": "nda-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NDA account registration frontend",
+  "main": "server.js",
+  "scripts": {
+    "build": "vite build",
+    "start": "npm run build && node server.js",
+    "dev": "vite --host 127.0.0.1"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  }
+}
